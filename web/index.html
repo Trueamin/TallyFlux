@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="matrix">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TallyFlux local dashboard for your personal Telegram ledger.">
+  <title>TallyFlux · Trueaminm</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <a class="brand" dir="ltr" href="https://github.com/Trueamin" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 100 50" aria-hidden="true"><polygon points="0,5 32,7 30,13 44,17 45,1.5 49,9 51,9 55,1.5 56,17 70,13 68,7 100,5 87,17.5 83,30.5 75,26.5 68,35 60,32.5 50,49 40,32.5 32,35 25,26.5 17,30.5 13,17.5"/></svg>
+        Trueaminm<span class="cursor"></span>
+      </a>
+      <div class="tools">
+        <span id="status"></span>
+        <select id="theme" dir="ltr" aria-label="Theme">
+          <option value="matrix">◈ Matrix</option><option value="amber">◈ Amber</option>
+          <option value="cyan">◈ Cyan</option><option value="dracula">◈ Dracula</option>
+        </select>
+        <button id="lang">فارسی</button>
+        <button id="logout" hidden></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="chrome">
+      <div class="prompt" dir="ltr"><i></i><i></i><i></i><code>user@trueaminm: <b>~/tallyflux</b></code></div>
+      <nav id="nav"></nav>
+    </div>
+    <section id="workspace" aria-live="polite"></section>
+    <footer><span dir="ltr">TallyFlux / v1.0</span><span id="footer"></span></footer>
+  </main>
+  <dialog id="dialog" aria-labelledby="modalTitle"></dialog>
+  <div id="toast" role="status" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
